@@ -1,4 +1,5 @@
 import { Mail, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
 import { Reveal } from "./ui/Reveal";
 import { SectionLabel } from "./ui/SectionLabel";
 import { siteConfig } from "@/lib/data";
@@ -65,6 +66,18 @@ export function Contact() {
                     </p>
                   </div>
                 </div>
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.1}>
+              <div className="glow-border relative mt-8 aspect-[510/700] max-h-[380px] overflow-hidden rounded-2xl border border-border">
+                <Image
+                  src="/inprotel-trust.png"
+                  alt="Compromiso de Inprotel con la calidad, el soporte y la relación con sus clientes"
+                  fill
+                  sizes="(min-width: 1024px) 35vw, 90vw"
+                  className="object-cover object-top"
+                />
               </div>
             </Reveal>
           </div>

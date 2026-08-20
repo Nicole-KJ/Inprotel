@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import { Reveal } from "./ui/Reveal";
 import { SectionLabel } from "./ui/SectionLabel";
 import { services } from "@/lib/data";
@@ -20,6 +21,18 @@ export function Services() {
               Solicitar cotización
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
+          </div>
+        </Reveal>
+
+        <Reveal delay={0.1}>
+          <div className="glow-border relative mt-10 aspect-[489/816] max-h-[380px] w-full max-w-xs overflow-hidden rounded-2xl border border-border sm:max-w-sm">
+            <Image
+              src="/inprotel-network.png"
+              alt="Torre de telecomunicaciones de Inprotel sobre una ciudad al atardecer"
+              fill
+              sizes="(min-width: 640px) 384px, 90vw"
+              className="object-cover"
+            />
           </div>
         </Reveal>
 

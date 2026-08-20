@@ -15,7 +15,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Logo />
+            <Logo variant="full" className="h-12" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted">
               {siteConfig.tagline}. Infraestructura crítica y telecomunicaciones con
               estándares de calidad superior.

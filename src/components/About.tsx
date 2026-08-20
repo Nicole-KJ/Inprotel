@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Reveal } from "./ui/Reveal";
 import { SectionLabel } from "./ui/SectionLabel";
 import { values } from "@/lib/data";
@@ -25,6 +26,18 @@ export function About() {
                 implementamos recursos de forma eficiente y capacitamos constantemente a
                 nuestro equipo para sostener la continuidad operativa de nuestros clientes.
               </p>
+            </Reveal>
+
+            <Reveal delay={0.1}>
+              <div className="glow-border relative mt-8 aspect-[514/700] max-h-[440px] overflow-hidden rounded-2xl border border-border">
+                <Image
+                  src="/inprotel-team.png"
+                  alt="Equipo técnico de Inprotel revisando un proyecto en campo"
+                  fill
+                  sizes="(min-width: 1024px) 35vw, 90vw"
+                  className="object-cover object-top"
+                />
+              </div>
             </Reveal>
           </div>
 
